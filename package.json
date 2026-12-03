@@ -1,0 +1,6 @@
+{
+  "name": "tool-kit41",
+  "version": "1.0.4",
+  "private": true,
+  "scripts": {"start": "node ."}
+}
